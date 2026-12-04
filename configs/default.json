@@ -1,0 +1,30 @@
+{
+  "project_name": "autonomous-racing-ai",
+  "seed": 42,
+  "paths": {
+    "logs_dir": "logs",
+    "checkpoints_dir": "checkpoints",
+    "configs_dir": "configs"
+  },
+  "logging": {
+    "level": "INFO",
+    "log_to_file": true,
+    "log_filename": "racing_ai.log"
+  },
+  "ppo": {
+    "total_timesteps": 60000,
+    "learning_rate": 0.0003,
+    "n_steps": 1024,
+    "batch_size": 64,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.005,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "net_arch": [64, 64],
+    "eval_freq": 5000,
+    "checkpoint_freq": 10000
+  }
+}

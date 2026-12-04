@@ -1,0 +1,25 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and experiment outputs
+logs/*.log
+logs/*.csv
+checkpoints/*.zip
+checkpoints/*.pt
+checkpoints/*.pth
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

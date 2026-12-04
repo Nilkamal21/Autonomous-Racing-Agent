@@ -1,0 +1,22 @@
+# Phase 1: Project Foundation
+numpy>=1.26.0,<3.0.0
+pytest>=8.0.0
+
+# Phase 2: 2D Simulator Visualization
+pygame>=2.5.0
+
+# Phase 3: Gymnasium RL Environment
+gymnasium>=0.29.0
+
+# Phase 5: CPU-only PyTorch and Stable-Baselines3 PPO
+# On CPU-only machines, install torch from https://download.pytorch.org/whl/cpu
+torch>=2.2.0
+stable-baselines3>=2.3.0
+
+# Phase 6: Experiment Evaluation & Visualization
+pandas>=2.1.0
+matplotlib>=3.8.0
+
+# Phase 7: Computer Vision & Hybrid Perception
+opencv-python>=4.9.0
+
